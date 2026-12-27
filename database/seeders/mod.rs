@@ -79,6 +79,8 @@ pub async fn database() -> laravel::Result<()> {
                     popularity: title.popularity,
                     average_rating: title.average_rating,
                     num_votes: title.num_votes,
+                    created_at: laravel::now(),
+                    updated_at: laravel::now(),
                 },
                 "id",
             )
@@ -96,6 +98,8 @@ pub async fn database() -> laravel::Result<()> {
                     birth_year: name.birth_year,
                     primary_professions: serde_json::json!(name.professions.split(',').collect::<Vec<_>>()),
                     popularity: 100,
+                    created_at: laravel::now(),
+                    updated_at: laravel::now(),
                 },
                 "id",
             )
@@ -130,6 +134,8 @@ pub async fn database() -> laravel::Result<()> {
                 category: *category,
                 characters: if characters.is_empty() { None } else { Some(*characters) },
                 ordering: *ordering,
+                created_at: laravel::now(),
+                updated_at: laravel::now(),
             }
         })
         .collect();
