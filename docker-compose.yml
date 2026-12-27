@@ -7,7 +7,7 @@ services:
       POSTGRES_DB: laravel
       POSTGRES_HOST_AUTH_METHOD: trust
     ports:
-      - "5432:5432"
+      - "55432:5432"
     command: ["postgres", "-c", "log_min_messages=warning", "-c", "max_connections=50"]
     tmpfs:
       - /tmp:size=64m
@@ -29,7 +29,7 @@ services:
     container_name: imdb-redis
     command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
     ports:
-      - "6379:6379"
+      - "56379:6379"
     logging:
       driver: json-file
       options:
