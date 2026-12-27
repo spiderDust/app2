@@ -1,0 +1,22 @@
+@layer components {
+    .page-layout {
+        max-width: 1200px;
+        margin-inline: auto;
+        padding: var(--ui-space-4);
+    }
+
+    .page-layout__section {
+        margin-block-end: var(--ui-space-5);
+    }
+
+    .page-layout__title {
+        font-size: 1.5rem;
+        margin-block-end: var(--ui-space-3);
+    }
+
+    .card-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+        gap: var(--ui-space-3);
+    }
+}

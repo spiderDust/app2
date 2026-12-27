@@ -1,4 +1,4 @@
-import '../css/app.css';
+import '../css/app.scss';
 import { createInertiaApp, router } from '@inertiajs/react';
 
 void createInertiaApp({

@@ -1,0 +1,9 @@
+@layer tokens {
+    [data-theme='theme2'] {
+        --ui-bg: oklch(97% 0.01 85);
+        --ui-bg-subtle: oklch(93% 0.015 85);
+        --ui-fg: oklch(20% 0.02 85);
+        --ui-fg-muted: oklch(45% 0.02 85);
+        --ui-accent: oklch(60% 0.15 45);
+    }
+}

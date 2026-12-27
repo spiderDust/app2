@@ -1,0 +1,15 @@
+@layer components {
+    .rating-stars {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--ui-space-1);
+        color: var(--ui-rating);
+        font-weight: 600;
+    }
+
+    .rating-stars__count {
+        color: var(--ui-fg-muted);
+        font-size: 0.8rem;
+        font-weight: 400;
+    }
+}

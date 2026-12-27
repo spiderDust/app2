@@ -1,0 +1,28 @@
+@layer components {
+    .site-header {
+        display: flex;
+        align-items: center;
+        gap: var(--ui-space-4);
+        padding: var(--ui-space-3) var(--ui-space-4);
+        background: var(--ui-bg-subtle);
+        border-block-end: 1px solid var(--ui-border);
+    }
+
+    .site-header__brand {
+        font-family: var(--ui-font-serif);
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--ui-accent);
+    }
+
+    .site-header__search {
+        flex: 1;
+        max-width: 480px;
+        padding: var(--ui-space-2) var(--ui-space-3);
+        background: var(--ui-bg);
+        color: var(--ui-fg);
+        border: 1px solid var(--ui-border);
+        border-radius: var(--ui-radius-md);
+        font: inherit;
+    }
+}

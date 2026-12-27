@@ -1,0 +1,36 @@
+@layer components {
+    .title-card {
+        display: flex;
+        flex-direction: column;
+        gap: var(--ui-space-2);
+        padding: var(--ui-space-2);
+        background: var(--ui-bg-subtle);
+        border: 1px solid var(--ui-border);
+        border-radius: var(--ui-radius-md);
+    }
+
+    .title-card__poster {
+        width: 100%;
+        aspect-ratio: 2 / 3;
+        object-fit: cover;
+        border-radius: var(--ui-radius-sm);
+        background: var(--ui-bg);
+    }
+
+    .title-card__poster--placeholder {
+        display: grid;
+        place-items: center;
+        color: var(--ui-fg-muted);
+        font-size: 2rem;
+    }
+
+    .title-card__name {
+        font-size: 0.95rem;
+        font-weight: 600;
+    }
+
+    .title-card__meta {
+        color: var(--ui-fg-muted);
+        font-size: 0.8rem;
+    }
+}

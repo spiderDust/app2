@@ -22,7 +22,6 @@ export default defineConfig(({ isSsrBuild }) => ({
         }),
         inertia(),
         react(),
-        tailwindcss(),
     ]),
     ssr: isSsrBuild ? { noExternal: true } : undefined,
     server: {

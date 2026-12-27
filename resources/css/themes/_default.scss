@@ -1,0 +1,28 @@
+@layer tokens {
+    :root {
+        color-scheme: dark light;
+
+        --ui-bg: var(--bs-body-bg, oklch(14% 0.01 260));
+        --ui-bg-subtle: var(--bs-secondary-bg, oklch(19% 0.015 260));
+        --ui-fg: var(--bs-body-color, oklch(94% 0.01 260));
+        --ui-fg-muted: var(--bs-secondary-color, oklch(72% 0.015 260));
+        --ui-border: var(--bs-border-color, oklch(32% 0.015 260));
+        --ui-accent: var(--bs-primary, oklch(82% 0.16 85));
+        --ui-accent-fg: var(--bs-primary-text-emphasis, oklch(18% 0.03 85));
+        --ui-danger: var(--bs-danger, oklch(65% 0.2 25));
+        --ui-rating: var(--bs-warning, oklch(85% 0.16 85));
+        --ui-focus: var(--bs-focus-ring-color, oklch(80% 0.12 85));
+
+        --ui-space-1: var(--bs-spacer-1, 0.25rem);
+        --ui-space-2: var(--bs-spacer-2, 0.5rem);
+        --ui-space-3: var(--bs-spacer-3, 1rem);
+        --ui-space-4: var(--bs-spacer-4, 1.5rem);
+        --ui-space-5: var(--bs-spacer-5, 3rem);
+
+        --ui-radius-sm: var(--bs-border-radius-sm, 0.25rem);
+        --ui-radius-md: var(--bs-border-radius, 0.5rem);
+        --ui-font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+        --ui-font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+        --ui-shadow: 0 8px 24px rgb(0 0 0 / 35%);
+    }
+}
