@@ -1,0 +1,42 @@
+services:
+  postgres:
+    image: postgres:18-alpine
+    container_name: imdb-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: laravel
+      POSTGRES_HOST_AUTH_METHOD: trust
+    ports:
+      - "5432:5432"
+    command: ["postgres", "-c", "log_min_messages=warning", "-c", "max_connections=50"]
+    tmpfs:
+      - /tmp:size=64m
+    volumes:
+      - ./.docker-data/pg:/var/lib/postgresql
+    logging:
+      driver: json-file
+      options:
+        max-size: "2m"
+        max-file: "1"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d laravel"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: imdb-redis
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
+    ports:
+      - "6379:6379"
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "1"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
